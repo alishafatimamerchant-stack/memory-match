@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Memory Match Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header class="main-header">
+            <h1>MEMORY MATCH</h1>
+            <div class="level-indicator">Currently Playing: <span id="current-level-display">Level 1</span></div>
+        </header>
+
+        <div class="container">
+            <header class="game-top-bar">
+                <div class="stats-board">
+                    <div class="track-box">Moves: <span id="moves-count" class="highlight-text">0</span></div>
+                    <div class="track-box">Time: <span id="time-left" class="highlight-timer">30s</span></div>
+                    <div class="track-box">Matches: <span id="match-count" class="highlight-text">0/6</span></div>
+                </div>
+                
+                <div class="levels">
+                    <button id="level-1" class="level-btn active">Level 1</button>
+                    <button id="level-2" class="level-btn locked">Level 2 🔒</button>
+                    <button id="level-3" class="level-btn locked">Level 3 🔒</button>
+                </div>
+            </header>
+
+            <main id="game-board" class="grid-container"></main>
+        </div>
+
+        <footer class="main-footer">
+            <p>Project by <strong>Siddiqa Zehra & Alisha Fatima</strong></p>
+        </footer>
+    </div>
+
+    <div id="game-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Victory!</h2>
+            <p id="modal-message">You completed the level.</p>
+            <button id="modal-action-btn">Next Level</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
